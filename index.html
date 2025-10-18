@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Soul</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="images/LOGO.jpg" alt="Iron Soul Logo"></img>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-icons">
+                    <a href="#" class="search-icon" title="Search products"><i class="fas fa-search"></i></a>
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Forge Your <span class="highlight">Iron Soul</span></h1>
+            <p>Premium fitness training and personal coaching to transform your body and mind</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Get Started</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/Gemini_Generated_Image_d6bwhod6bwhod6bw.png" alt="Fitness Training" id="hero-img">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Personal Training</h3>
+                    <p>One-on-one coaching sessions tailored to your fitness goals and needs</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Group Classes</h3>
+                    <p>High-energy group fitness classes for motivation and community</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Personalized meal plans and nutrition guidance for optimal results</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Wellness Programs</h3>
+                    <p>Comprehensive wellness programs for mind, body, and soul</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/Wight loss.png" alt="Premium Protein Powder" onerror="this.src='images/placeholder.jpg'">
+                        <div class="product-badge">Best Seller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Top Weight Loss Drink Recipes</h3>
+                        <div class="product-price">$26.99</div>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(128 reviews)</span>
+                        </div>
+                        <button class="view-details" onclick="viewProductDetails(1)">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="buy-now" onclick="window.location.href='https://copecart.com/us/products/eac21b8d/p/MahmoudBaligh'">
+                            <i class="fas fa-shopping-cart"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/31 Day.png" alt="Pre-Workout Energy" onerror="this.src='images/placeholder.jpg'">
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">31 Day Challenge</h3>
+                        <div class="product-price">$39.89</div>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(89 reviews)</span>
+                        </div>
+                        <button class="view-details" onclick="viewProductDetails(2)">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="buy-now" onclick="window.location.href='https://copecart.com/us/products/d5fad71c/p/MahmoudBaligh'">
+                            <i class="fas fa-shopping-cart"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/global loss.png" alt="Resistance Bands Set" onerror="this.src='images/placeholder.jpg'">
+                        <div class="product-badge">Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Global Weight Loss Recipes</h3>
+                        <div class="product-price">$49.99</div>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(156 reviews)</span>
+                        </div>
+                        <button class="view-details" onclick="viewProductDetails(3)">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="buy-now" onclick="window.location.href='https://copecart.com/us/products/b68e3385/p/MahmoudBaligh'">
+                            <i class="fas fa-shopping-cart"></i> Buy Now
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/slimdown.png" alt="Slimdown Home Remedy Guide" onerror="this.src='images/placeholder.jpg'">
+                        <div class="product-badge">Essential</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Slimdown Home Remedy Guide. [E-Book & Video]</h3>
+                        <div class="product-price">$38.99</div>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(203 reviews)</span>
+                        </div>
+                        <button class="view-details" onclick="viewProductDetails(4)">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="buy-now" onclick="window.location.href='https://copecart.com/us/products/733ae11c/p/MahmoudBaligh'">
+                            <i class="fas fa-shopping-cart"></i> Buy Now       
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#contact" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose Iron Soul?</h2>
+                    <p>We're more than just a fitness center. We're your partners in transformation, providing premium quality training and unwavering support for your fitness journey.</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Certified Personal Trainers</li>
+                        <li><i class="fas fa-check"></i> State-of-the-Art Equipment</li>
+                        <li><i class="fas fa-check"></i> Flexible Scheduling</li>
+                        <li><i class="fas fa-check"></i> 30-Day Money Back Guarantee</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started Today</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/Gemini_Generated_Image_d6bwhod6bwhod6bw.png" alt="About Iron Soul">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to Transform Your Life?</h3>
+                    <p>Contact us today to start your fitness journey with Iron Soul.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@ironsoul.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Fitness Street, Gym City, GC 12345</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone">
+                        <select required>
+                            <option value="">Select Service</option>
+                            <option value="personal-training">Personal Training</option>
+                            <option value="group-classes">Group Classes</option>
+                            <option value="nutrition">Nutrition Coaching</option>
+                            <option value="wellness">Wellness Programs</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="5"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Strong, Stay Informed</h2>
+                <p>Get the latest fitness tips, product updates, and exclusive offers</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-dumbbell"></i> Iron Soul</h3>
+                    <p>Forging strength, building character, transforming lives through premium fitness equipment and unwavering dedication.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Personal Training</a></li>
+                        <li><a href="#services">Group Classes</a></li>
+                        <li><a href="#services">Nutrition Coaching</a></li>
+                        <li><a href="#services">Wellness Programs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#services">Book Session</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#contact">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Iron Soul. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
